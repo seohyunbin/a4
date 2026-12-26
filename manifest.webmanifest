@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "lang": "ko",
+  "display": "standalone",
+  "name": "사진찍음이",
+  "short_name": "사진찍음이",
+  "icons": [{ "src": "./icon.jpeg", "sizes": "474x474", "type": "image/jpeg" }],
+  "background_color": "#fcfdfd",
+  "theme_color": "#fcfdfd"
+}
